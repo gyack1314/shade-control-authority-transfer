@@ -1,0 +1,20 @@
+{"received": 0, "kind": "authority", "source": "desk", "data": {"controller": "region", "devices": ["a", "b", "c", "d"], "epoch": 1, "until": 90}}
+{"received": 3, "kind": "trial", "source": "desk", "data": {"id": "sun1", "group": "hall", "target": 42, "from": 10, "until": 49}}
+{"received": 7, "kind": "ready", "source": "c", "data": {"epoch": 1, "angle": 42, "actual": 7}}
+{"received": 7, "kind": "ready", "source": "d", "data": {"epoch": 1, "angle": 42, "actual": 7}}
+{"received": 11, "kind": "received", "source": "a", "data": {"action": "turn1", "epoch": 1}}
+{"received": 12, "kind": "received", "source": "b", "data": {"action": "turn1", "epoch": 1}}
+{"received": 15, "kind": "takeover", "source": "desk", "data": {"controller": "local", "devices": ["a"], "epoch": 2, "until": 40}}
+{"received": 17, "kind": "offline", "source": "region", "data": {}}
+{"received": 18, "kind": "moved", "source": "a", "data": {"action": "local1", "epoch": 2, "angle": 15, "actual": 17}}
+{"received": 24, "kind": "moved", "source": "b", "data": {"action": "turn1", "epoch": 1, "angle": 42, "actual": 20}}
+{"received": 25, "kind": "lux", "source": "p-b", "data": {"when": 23, "device": "b", "location": "B", "lux": 520}}
+{"received": 25, "kind": "lux", "source": "p-d", "data": {"when": 23, "device": "d", "location": "D", "lux": 512}}
+{"received": 26, "kind": "move_sensor", "source": "desk", "data": {"probe": "p-c", "from": "C", "to": "A", "actual": 24}}
+{"received": 30, "kind": "moved", "source": "a", "data": {"action": "turn1", "epoch": 1, "angle": 42, "actual": 14}}
+{"received": 36, "kind": "attested", "source": "b", "data": {"action": "turn1", "epoch": 1, "angle": 42, "at": 36}}
+{"received": 39, "kind": "release", "source": "local", "data": {"epoch": 2, "devices": ["a"]}}
+{"received": 43, "kind": "online", "source": "region", "data": {"epoch": 1}}
+{"received": 45, "kind": "lux", "source": "p-c", "data": {"when": 37, "device": "c", "location": "C", "lux": 510}}
+{"received": 49, "kind": "trial", "source": "desk", "data": {"id": "sun2", "group": "hall", "target": 30, "from": 54, "until": 80}}
+{"received": 53, "kind": "authority", "source": "desk", "data": {"controller": "region", "devices": ["a", "b"], "epoch": 3, "until": 88}}

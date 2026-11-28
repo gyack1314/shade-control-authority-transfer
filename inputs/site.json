@@ -1,0 +1,22 @@
+{
+  "groups": {
+    "hall": [
+      "a",
+      "b"
+    ],
+    "control": [
+      "c",
+      "d"
+    ]
+  },
+  "pairs": {
+    "a": "c",
+    "b": "d"
+  },
+  "lux_tolerance": 18,
+  "action_delta_max": 10,
+  "controller_priority": [
+    "local",
+    "region"
+  ]
+}
