@@ -1,22 +1,24 @@
 {
+  "defaults": {
+    "takeover_unit": "device",
+    "control_period": 90,
+    "lux_tolerance": 18,
+    "action_delta_max": 10,
+    "manual_exceptions": []
+  },
   "groups": {
-    "hall": [
-      "a",
-      "b"
-    ],
-    "control": [
-      "c",
-      "d"
-    ]
+    "hall": {
+      "devices": ["a", "b"],
+      "manual_exceptions": ["occupant-request"]
+    },
+    "control": {
+      "devices": ["c", "d"],
+      "takeover_unit": "group"
+    }
   },
   "pairs": {
     "a": "c",
     "b": "d"
   },
-  "lux_tolerance": 18,
-  "action_delta_max": 10,
-  "controller_priority": [
-    "local",
-    "region"
-  ]
+  "controller_priority": ["local", "region"]
 }
